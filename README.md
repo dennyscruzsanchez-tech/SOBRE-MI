@@ -1,8 +1,23 @@
-# About Dennys Yahir Cruz Sanchez
+# Sobre Mí
 
-Dennys Yahir Cruz Sanchez is a 5th year high school student from Colegio San José Obrero in Sullana. He has a passion for programming and enjoys learning new technologies and coding practices. Dennys is dedicated to improving his skills and contributing to software development projects. 
+¡Hola! 👋 Me llamo **Dennys Yahir Cruz Sánchez**
 
-## Interests
-- Programming
-- Technology
-- Software Development
+## 📚 Educación
+
+- **Colegio:** Colegio San José Obrero de Sullana
+- **Grado Actual:** 5to Año "A" de Secundaria
+
+## 💻 Pasión
+
+Me encanta la **programación e informática**. Disfruto aprendiendo nuevas tecnologías y resolviendo problemas a través del código. ❤️
+
+## 🚀 Objetivo
+
+Continuar desarrollando mis habilidades en programación y convertirme en un profesional en el área de tecnología e informática.
+
+---
+
+**Ubicación:** Sullana, Perú  
+**GitHub:** [@dennyscruzsanchez-tech](https://github.com/dennyscruzsanchez-tech)
+
+_Última actualización: Abril 2026_
